@@ -1,0 +1,6 @@
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/controller/MyController.java
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/dto/MyUrl.java
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/dto/User.java
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/repository/UrlRepository.java
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/repository/UserRepository.java
+/app/Login_task/Login_task/src/main/java/com/tele/url_short/UrlShortApplication.java

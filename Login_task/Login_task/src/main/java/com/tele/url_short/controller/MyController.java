@@ -27,12 +27,14 @@ public class MyController {
     UrlRepository urlRepository;
 
     @GetMapping({ "/", "/login" })
-    public String login() {
+    public String login(ModelMap map) {
+        map.put("page", "login");
         return "login";
     }
 
     @GetMapping("/signup")
-    public String signup() {
+    public String signup(ModelMap map) {
+        map.put("page", "signup");
         return "signup";
     }
 
@@ -66,7 +68,8 @@ public class MyController {
     }
 
     @GetMapping("/add-url")
-    public String addUrl() {
+    public String addUrl(ModelMap map) {
+        map.put("page", "add-url");
         return "url";
     }
 
@@ -78,6 +81,7 @@ public class MyController {
 
     @GetMapping("/home")
     public String loadHome(ModelMap map) {
+        map.put("page", "home");
         List<MyUrl> list = urlRepository.findAll();
         map.put("list", list);
         return "dashboard";

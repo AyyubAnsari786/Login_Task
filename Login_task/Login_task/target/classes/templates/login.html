@@ -121,10 +121,42 @@
 			margin-top: 10px;
 			color: hsl(263, 80%, 4%);
 		}
+
+		.top-bar {
+            background-color: #04101c;
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top-bar-button {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .top-bar-button:hover {
+            background-color: #155799;
+        }
+
+        .top-bar-button.active {
+            background-color: #159957;
+        }
 	</style>
 </head>
 
 <body>
+	<div class="top-bar">
+        <a href="/home" class="top-bar-button" th:classappend="${page == 'home' ? 'active' : ''}">Home</a>
+        <a href="/login" class="top-bar-button" th:classappend="${page == 'login' ? 'active' : ''}">Login</a>
+        <a href="/signup" class="top-bar-button" th:classappend="${page == 'signup' ? 'active' : ''}">Signup</a>
+        <a href="/home" class="top-bar-button" th:classappend="${page == 'dashboard' ? 'active' : ''}">Dashboard</a>
+    </div>
 	<h2 style="color: green;" th:text="${pos}"></h2>
 	<h3 style="color: red;" th:text="${neg}"></h3>
 	<h1>
